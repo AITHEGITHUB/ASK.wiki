@@ -32,3 +32,17 @@
 - 현재 디렉토리를 git의 저장소로 만듭니다.
     > git init
 
+### git이 관리할 대상으로 파일 등록
+***
+- i : insert
+- w : write
+- q : quit
+***
+- 파일 생성
+    > vim f1.txt
+    > VIM 환경에서 i 눌려
+    > f1 : 1 (내용) 입력
+    > esc 눌려
+    > :wq 후 enter
+- git
+
