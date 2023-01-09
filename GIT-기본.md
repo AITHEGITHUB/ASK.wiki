@@ -57,4 +57,18 @@
 - 파일 확인해보자
     > cat f1.txt
 
+### 버전 만들기 (commit)
+- 버전을 만든 사람에 대한 정보 설정 (최초 1회 설정 필요)
+    > git config --global user.name "자신의 닉네임"
+
+    > git config --global user.email "자신의 이메일"
+
+- commit을 해보자
+    > git commit
+
+    > 가장 상단에 1 입력 해보자(i, esc, :wq 사용)
+
+- commit log 확인해보자
+    > git log
+
 
