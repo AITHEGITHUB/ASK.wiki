@@ -9,11 +9,14 @@
 ## AITHE Project 
 1. [복지부 2021-2022](https://github.com/AITHEGITHUB/ASK/wiki/%EB%B3%B5%EC%A7%80%EB%B6%80)
 
-
-## sub Project 
+## semi Project 
 - Kaggle project 1
 - Kaggle project 2
 - Dacon project 1
+
+## 자격증
+1. ADsP/ADP
+2. 빅데이터분석기사
 
 ## Technic
 - Dataiku
