@@ -54,4 +54,7 @@
     > git add
 - add 후 프로젝트 폴더 상태 확인
     > git status
+- 파일 확인해보자
+    > cat f1.txt
+
 
