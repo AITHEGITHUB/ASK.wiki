@@ -26,4 +26,4 @@
 - mkdir : 디렉토리 생성
 ***
 - 기본 디렉토리 지정 후 gitfth 디렉토리 생성 (디렉토리 명 마음대로 하세요)
-> mkdir gitfth
+>> mkdir gitfth
