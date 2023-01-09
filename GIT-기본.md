@@ -4,7 +4,7 @@
 - history
 1. 2023.01.09 : 최초 작성
 
-### 개요
+### 시작
 - 생활코딩의 '지옥에서 온 GIT'을 참고함 (https://opentutorials.org/course/2708)
 - 오픈소스인 git의 가장 기본적인 활용과 작동 원리를 익힘(init, status, add, commit, log 등)
 - 기본적인 리눅스 명령어와 VIM에 대해서도 따라해보기
