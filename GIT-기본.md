@@ -21,3 +21,5 @@
 - window > git bash 실행
 
 ### 저장소 만들기
+* cd [dir] : 디렉토리 이동
+* mkdir : 디렉토리 생성
