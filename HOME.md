@@ -4,8 +4,8 @@
 
 ## ASK 발표자료
 1. [EDA](https://github.com/AITHEGITHUB/ASK/wiki/EDA)
-2-1. [Pandas Advanced](https://github.com/AITHEGITHUB/ASK/wiki/Pandas-Advanced) 
-2-2. GIT
+2.1. [Pandas Advanced](https://github.com/AITHEGITHUB/ASK/wiki/Pandas-Advanced) 
+2.2. GIT
 
 ## AITHE Project 
 1. [복지부 2021-2022](https://github.com/AITHEGITHUB/ASK/wiki/%EB%B3%B5%EC%A7%80%EB%B6%80)
