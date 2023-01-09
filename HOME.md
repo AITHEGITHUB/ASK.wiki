@@ -4,7 +4,7 @@
 
 ## ASK 발표자료
 - [1주차 : EDA](https://github.com/AITHEGITHUB/ASK/wiki/EDA)
-- [2주차 : Pandas Advanced / GIT](https://github.com/AITHEGITHUB/ASK/wiki/Pandas-Advanced) 
+- [2주차 : Pandas Advanced](https://github.com/AITHEGITHUB/ASK/wiki/Pandas-Advanced) 
 
 ## AITHE Project 
 - [복지부 2021-2022](https://github.com/AITHEGITHUB/ASK/wiki/%EB%B3%B5%EC%A7%80%EB%B6%80)
