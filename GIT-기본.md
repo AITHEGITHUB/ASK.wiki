@@ -39,12 +39,15 @@
 - q : quit
 ***
 - 파일 생성
-'''
     > vim f1.txt
     > VIM 환경에서 i 눌려 (편집모드)
     > f1 : 1 (내용) 입력
     > esc 눌려 (명령모드)
     > :wq 후 enter
-'''
-- git
+- 프로젝트 폴더 상태 확인
+    > git status
+- git이 파일을 추적하도록 명령
+    > git add
+- add 후 프로젝트 폴더 상태 확인
+    > git status
 
