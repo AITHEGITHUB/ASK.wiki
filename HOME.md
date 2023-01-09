@@ -20,7 +20,7 @@
 
 ## Technic
 - Dataiku
-- Pandas
+- python
 - R
 - SAS
 - Power BI
