@@ -3,12 +3,11 @@
 - 추가로 다른 업무 관련 문서들을 WIKI로 정리합니다.
 
 ## ASK 발표자료
-1. [EDA](https://github.com/AITHEGITHUB/ASK/wiki/EDA)
-2. [Pandas Advanced](https://github.com/AITHEGITHUB/ASK/wiki/Pandas-Advanced) 
-3. GIT
+- [1주차 : EDA](https://github.com/AITHEGITHUB/ASK/wiki/EDA)
+- [2주차 : Pandas Advanced / GIT](https://github.com/AITHEGITHUB/ASK/wiki/Pandas-Advanced) 
 
 ## AITHE Project 
-1. [복지부 2021-2022](https://github.com/AITHEGITHUB/ASK/wiki/%EB%B3%B5%EC%A7%80%EB%B6%80)
+- [복지부 2021-2022](https://github.com/AITHEGITHUB/ASK/wiki/%EB%B3%B5%EC%A7%80%EB%B6%80)
 
 ## semi Project 
 - Kaggle project 1
@@ -16,8 +15,8 @@
 - Dacon project 1
 
 ## 자격증
-1. ADsP/ADP
-2. 빅데이터분석기사
+- ADsP/ADP
+- 빅데이터분석기사
 
 ## Technic
 - Dataiku
