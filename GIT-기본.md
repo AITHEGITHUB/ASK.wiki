@@ -15,4 +15,8 @@
 - CVS -> SVN -> GIT 순서로 발달
 - 본인이 하는 일이 복잡하지 않으면 드롭박스나, 구글 드라이브로 시작하는게 가장 적절함
 
-### GIT 
+### GIT 설치 및 실행
+- https://git-scm.com/download/win
+- 별도 세팅 없이 설치 완료
+- window > git bash 실행
+
